@@ -3,6 +3,7 @@
 # dependencies
 /node_modules
 /.pnp
+/bj.md
 .pnp.js
 
 # testing
